@@ -21,7 +21,7 @@ jobs:
       with:
         java-version: 21
         distribution: temurin
-    - uses: sbt/setup-sbt@v1.5.16
+    - uses: sbt/setup-sbt@v1.6.1
     - run: echo "${{ secrets.APP_PRIVATE_KEY }}" > key.pem
     - run: sbt
            -v

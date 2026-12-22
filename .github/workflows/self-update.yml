@@ -19,7 +19,7 @@ jobs:
         distribution: temurin
     - uses: sbt/setup-sbt@v1.5.16
     - id: generate_token
-      uses: actions/create-github-app-token@v3.4.0
+      uses: actions/create-github-app-token@v3.5.0
       with:
         client-id: 89536
         private-key: ${{ secrets.XUWEI_K_BOT_KEY }}

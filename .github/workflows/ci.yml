@@ -17,7 +17,7 @@ jobs:
       with:
         java-version: 21
         distribution: temurin
-    - uses: sbt/setup-sbt@v1.5.16
+    - uses: sbt/setup-sbt@v1.6.1
     - run: sbt -v scalafmtSbtCheck
     - run: sbt -v scalafmtCheckAll
     - run: sbt -v Test/compile
